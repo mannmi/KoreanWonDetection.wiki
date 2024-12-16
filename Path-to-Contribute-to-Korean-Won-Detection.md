@@ -77,3 +77,9 @@ Computer Vision works by teaching computers to interpret images, videos, and oth
 7. Learn and Compete:
    * Explore tutorials on OpenCV or PyImageSearch.
    * Join Kaggle competitions to practice real-world scenarios.
+
+
+
+##What for next?
+Join Discord Server of Korean Won Detection!
+[Easy tutorial For Korean Won Detection](https://www.youtube.com/watch?v=BTIA6J3FxKE)
