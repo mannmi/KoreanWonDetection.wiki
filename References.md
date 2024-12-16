@@ -1,6 +1,8 @@
 # Introduction
 **Note**: This can help you to understand the basic information of currency detection.
 
+
+
 ## Features of Korean Won
 
 ### Intaglio latent Images
@@ -59,6 +61,7 @@ Without holding the note up to the light, the hidden face value number can be ob
 It enhances security and allows for quick verification of the note's authenticity.
 
 link: [https://www.komsco.com/guide/sub4.html](https://www.komsco.com/guide/sub4.html)
+
 
 
 ## Currency detecton for visually impaired 
