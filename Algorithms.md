@@ -1,13 +1,13 @@
 # Affinity Propagation
 
-## Overview
+### Overview
 Affinity Propagation is a clustering algorithm that identifies a set of "exemplars" among the data points and forms clusters around these exemplars. Unlike other clustering methods (e.g., K-Means), it does not require the number of clusters to be specified beforehand. Instead, it works by exchanging messages between data points until a good set of exemplars and clusters emerge.
 
 This example demonstrates how to perform Affinity Propagation clustering using the `scikit-learn` library.
 
 ---
 
-## Code
+### Code
 
 ```python
 # Import required libraries
