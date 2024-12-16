@@ -88,7 +88,7 @@ Currency recognition systems aim to **help visually impaired individuals** ident
 4. Recognition and Feedback:
   - The denomination is identified and communicated to the user via audio output (e.g., "10,000 won").
 
-link: https://www.ijres.org/papers/Volume-11/Issue-4/[1104732738.pdf](https://www.ijres.org/papers/Volume-11/Issue-4/1104732738.pdf)
+link: [https://www.ijres.org/papers/Volume-11/Issue-4/1104732738.pdf](https://www.ijres.org/papers/Volume-11/Issue-4/1104732738.pdf)
 
 
 - Run in "check" mode (print formatting issues)
