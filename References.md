@@ -1,25 +1,64 @@
-# Instruction
-**Note**: clang-format 12 is used as a baseline
+# Introduction
+**Note**: This can help you to understand the basic information of currency detection.
 
-## Installation
-Standalone LLVM builds - LLVM GitHub Releases: https://github.com/llvm/llvm-project/releases
+## Features of Korean Won
 
-For example 16: https://github.com/llvm/llvm-project/releases/tag/llvmorg-16.0.4
+### Intaglio latent Images
+- Description:
+When viewed at an angle (askance) from the position of the eyes, the word 'WON' appears.
+- How it works:
+This effect is achieved using a special intaglio printing method, which creates fine grooves and patterns on the note.
+- Purpose:
+It helps verify the authenticity of the currency because the latent image is difficult to reproduce in counterfeit banknotes.
 
-### Debian/Ubuntu
-`sudo apt install clang-format`
+### Windowed Security Thread
+- Description:
+The security thread is a plastic film that includes hologram letters.
+- Appearance:
+It is partially exposed at regular intervals on the left side of the portrait (obverse side of the note).
+- Purpose:
+Prevents counterfeiting as hologram technology is challenging to replicate.
+Acts as a verification feature for checking the authenticity of banknotes.
 
-Ubuntu 22.04 - clang-format 14
+### Color-Shifted Ink
+- Description:
+Special ink is mixed with materials that have different light reflection properties.
+- Effect:
+When the note is tilted at various angles, the face value number changes color from green to blue.
+- Purpose:
+This feature makes counterfeiting more difficult because reproducing color-shifting ink requires advanced technology.
 
-### Windows
-One of variants:
+### See Through Register
+- Description:
+The Taeguek symbol (a traditional Korean symbol) is divided and printed on both sides of a banknote.
+- How it works:
+When the note is held up to light, the two divided shapes align perfectly to form a complete Taeguek.
+- Description:
+This feature is used to verify the authenticity of the banknote since precise alignment is difficult to replicate in counterfeit notes.
 
-   - Visual studio component "C++ Clang Tools for Windows"
-   - Visual Studio extension: https://marketplace.visualstudio.com/items?itemName=LLVMExtensions.ClangFormat
-### OSX
-`brew install clang-format`
+### Micro Lettering
+- Description:
+Tiny letters or patterns are printed on the banknote that are difficult to see with the naked eye but can be observed using a magnifier.
+- Forgery Detection:
+When counterfeit banknotes are created using color printers or copiers, the micro lettering often appears as a solid or dotted line instead of clear letters.
+- Purpose:
+Micro lettering prevents counterfeiting since it requires advanced printing technology to replicate with precision.
 
-## Run
+### Watermark
+- Description:
+When the banknote is held up to light, a hidden reverse image portrait becomes visible in the blank space on the left side of the note.
+- How it works:
+This effect is created by variations in the thickness of the paper during the manufacturing process.
+- Purpose:
+Watermarks are difficult to counterfeit as they require specialized printing and paper manufacturing processes.
+
+### SPAS (Special Press and Soldering)
+- Description:
+Without holding the note up to the light, the hidden face value number can be observed directly with the naked eye due to enlarged thickness differences in certain areas of the note.
+- Purpose:
+It enhances security and allows for quick verification of the note's authenticity.
+
+## Currency detecton for visually impaired 
 - Run in "check" mode (print formatting issues)
 `clang-format --style=file:${HOME}/my-clang-format --dry-run --Werror <path-to-src-file>`
 - Run in "inplace edit" mode (replace file contents with formatted code)
