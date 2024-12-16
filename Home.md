@@ -1,6 +1,6 @@
-OpenCV Wiki
+# OpenCV Wiki
 ---
-General resources
+## General resources
 ---
 - 🌐 [Official site](https://opencv.org/) - read about the library, subscribe to the [news](https://opencv.org/news), browse [releases](https://opencv.org/releases/) and study the [license](https://opencv.org/license/)
 
@@ -16,7 +16,7 @@ nightly releases: [4.x](https://docs.opencv.org/4.x) and upcoming [5.x](https://
 
 - 📞 [Meeting Notes](https://github.com/opencv/opencv/wiki/Meeting_notes)
 
-Development
+## Development
 ---
 - [💻 📷 OpenCV GSoC Ideas List 2024 💻 🎥](https://github.com/opencv/opencv/wiki/GSoC_2024)
 
@@ -40,7 +40,7 @@ Development
    - [opencv_extra](https://github.com/opencv/opencv_extra/pulls)
 - [Contribution guide](https://github.com/opencv/opencv/wiki/How_to_contribute) and [coding style guide](https://github.com/opencv/opencv/wiki/Coding_Style_Guide)
 
-Obsolete links
+## Obsolete links
 ---
 Main OpenCV repository has been converted to git and compactified. History begins with the famous "atomic bomb" commit which dates back to May 11, 2010 and all prior commits are stored in the separate "OpenCV Attic" repository: https://github.com/opencv/opencv_attic
 
