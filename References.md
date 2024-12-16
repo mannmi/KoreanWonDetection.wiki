@@ -134,20 +134,20 @@ The currency recognition process is divided into systematic steps:
 - Input Sources:
    - Currency notes are fed into systems via cameras (e.g., ATMs, vending machines, or mobile apps).
 2. Preprocessing
-- Images are:
-   - Resized to uniform dimensions for standardized processing.
-   - Normalized to enhance brightness and contrast.
-   - Filtered to reduce noise and highlight key patterns.
+   - Images are:
+      - Resized to uniform dimensions for standardized processing.
+      - Normalized to enhance brightness and contrast.
+      - Filtered to reduce noise and highlight key patterns.
 3. Feature Extraction
-- Algorithms detect:
-   - Contours, textures, and edges.
-   - Security elements (e.g., holograms, watermarks, UV-sensitive markings).
+   - Algorithms detect:
+      - Contours, textures, and edges.
+      - Security elements (e.g., holograms, watermarks, UV-sensitive markings).
 4. Classification
-- ML/DL Algorithms:
-   - Classify denominations based on extracted features.
-   - Detect counterfeits by comparing extracted features to genuine banknote datasets.
+   - ML/DL Algorithms:
+      - Classify denominations based on extracted features.
+      - Detect counterfeits by comparing extracted features to genuine banknote datasets.
 5. Output
-- Recognition Results:
-   - Denomination and authenticity are displayed or announced.
+   - Recognition Results:
+      - Denomination and authenticity are displayed or announced.
 
 link: [https://saiwa.ai/blog/currency-recognition-using-image-processing](https://saiwa.ai/blog/currency-recognition-using-image-processing)
