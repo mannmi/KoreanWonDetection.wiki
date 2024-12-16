@@ -60,7 +60,37 @@ It enhances security and allows for quick verification of the note's authenticit
 
 link: [https://www.komsco.com/guide/sub4.html](https://www.komsco.com/guide/sub4.html)
 
+
 ## Currency detecton for visually impaired 
+
+### Purpose
+Currency recognition systems aim to **help visually impaired individuals** identify banknotes easily and accurately. These systems typically provide audio or tactile feedback to communicate the banknote's denomination.
+
+### Key Techniques
+1. Computer Vision
+  - Uses image processing and deep learning models to analyze captured images of banknotes.
+  - Features like color, patterns, text, holograms, and unique visual markers are extracted.
+2. Machine Learning Models
+  - Convolutional Neural Networks (CNNs): Classify and recognize denominations based on banknote images.
+  - YOLO (You Only Look Once): Detect and recognize banknotes in real-time video streams.
+3. Optical Character Recognition (OCR)
+  - Extracts and processes text (e.g., serial numbers, denominations) for identification.
+4. Edge and Feature Detection
+  - Algorithms like SIFT (Scale-Invariant Feature Transform) detect patterns, edges, and unique markers to differentiate banknotes.
+
+### Workflow
+1. Image Capture:
+  - A smartphone or camera captures the image of the banknote.
+2. Image Preprocessing:
+  - Noise reduction, grayscale conversion, and alignment ensure clarity.
+3. Feature Extraction:
+  - Color shifts, security features, and text are analyzed for accurate classification.
+4. Recognition and Feedback:
+  - The denomination is identified and communicated to the user via audio output (e.g., "10,000 won").
+
+link: https://www.ijres.org/papers/Volume-11/Issue-4/[1104732738.pdf](https://www.ijres.org/papers/Volume-11/Issue-4/1104732738.pdf)
+
+
 - Run in "check" mode (print formatting issues)
 `clang-format --style=file:${HOME}/my-clang-format --dry-run --Werror <path-to-src-file>`
 - Run in "inplace edit" mode (replace file contents with formatted code)
