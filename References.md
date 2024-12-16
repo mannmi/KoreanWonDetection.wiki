@@ -1,5 +1,5 @@
-# Introduction
-**Note**: This can help you to understand the basic information of currency detection.
+# References for basic understandings
+**Note**: These can help you to understand the basic information of currency detection.
 
 
 
@@ -16,7 +16,7 @@ It helps verify the authenticity of the currency because the latent image is dif
 ### Windowed Security Thread
 - Description:
 The security thread is a plastic film that includes hologram letters.
-- Appearance:
+- How it works:
 It is partially exposed at regular intervals on the left side of the portrait (obverse side of the note).
 - Purpose:
 Prevents counterfeiting as hologram technology is challenging to replicate.
@@ -25,7 +25,7 @@ Acts as a verification feature for checking the authenticity of banknotes.
 ### Color-Shifted Ink
 - Description:
 Special ink is mixed with materials that have different light reflection properties.
-- Effect:
+- How it works:
 When the note is tilted at various angles, the face value number changes color from green to blue.
 - Purpose:
 This feature makes counterfeiting more difficult because reproducing color-shifting ink requires advanced technology.
@@ -41,7 +41,7 @@ This feature is used to verify the authenticity of the banknote since precise al
 ### Micro Lettering
 - Description:
 Tiny letters or patterns are printed on the banknote that are difficult to see with the naked eye but can be observed using a magnifier.
-- Forgery Detection:
+- How it works:
 When counterfeit banknotes are created using color printers or copiers, the micro lettering often appears as a solid or dotted line instead of clear letters.
 - Purpose:
 Micro lettering prevents counterfeiting since it requires advanced printing technology to replicate with precision.
