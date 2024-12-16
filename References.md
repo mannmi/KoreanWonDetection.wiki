@@ -3,7 +3,7 @@
 
 
 
-## Features of Korean Won
+## 1. Features of Korean Won
 
 ### Intaglio latent Images
 - Description:
@@ -64,7 +64,7 @@ link: [https://www.komsco.com/guide/sub4.html](https://www.komsco.com/guide/sub4
 
 
 
-## Currency detecton for visually impaired 
+## 2. Currency detection for visually impaired 
 
 ### Purpose
 Currency recognition systems aim to **help visually impaired individuals** identify banknotes easily and accurately. These systems typically provide audio or tactile feedback to communicate the banknote's denomination.
@@ -92,3 +92,62 @@ Currency recognition systems aim to **help visually impaired individuals** ident
    - The denomination is identified and communicated to the user via audio output (e.g., "10,000 won").
 
 link: [https://www.ijres.org/papers/Volume-11/Issue-4/1104732738.pdf](https://www.ijres.org/papers/Volume-11/Issue-4/1104732738.pdf)
+
+
+
+## 3. Currency Recognition Using Image Processing (Detecting Counterfeit)
+
+### Purpose
+The article highlights various applications and goals of currency recognition systems:
+- Automation: Streamline cash handling processes in banking, retail, and vending machines.
+- Accessibility: Assist visually impaired individuals in identifying denominations.
+- Counterfeit Detection: Identify fraudulent banknotes by examining security features.
+- Efficiency: Reduce human error and enhance the speed of transactions in financial sectors.
+- Global Applicability: Facilitate currency exchange and recognition across multiple currencies.
+
+### Key Techniques
+The system relies on advanced image processing and machine learning methods:
+a. Preprocessing
+   - Noise Reduction: Filters to remove irrelevant data (Gaussian smoothing, median filtering).
+   - Image Enhancement: Improves clarity through normalization and histogram equalization.
+   - Edge Detection: Identifies contours and boundaries in images to extract relevant features.
+   - Sharpening: Highlights details for better feature extraction.
+b. Feature Extraction
+   - Security Features: Analyzes visible elements like watermarks, microprinting, and holograms.
+   - UV/IR Imaging: Uses ultraviolet and infrared sensors for hidden features detection.
+   - Texture and Color Analysis: Recognizes patterns, shades, and unique designs on banknotes.
+c. Classification Algorithms
+   - Machine Learning:
+      - Support Vector Machines (SVMs).
+      - Decision Trees.
+   - Deep Learning:
+      - Convolutional Neural Networks (CNNs): For pattern recognition and counterfeit detection.
+      - YOLO (You Only Look Once): Real-time object detection for multiple denominations.
+   - Anomaly Detection: Detects counterfeit bills by identifying discrepancies in texture, design, or security features.
+
+### 3. Workflow
+The currency recognition process is divided into systematic steps:
+1. Image Acquisition
+- Capture Method:
+   - High-resolution cameras or scanners collect images of currency.
+   - Controlled lighting conditions ensure clarity and consistency.
+- Input Sources:
+   - Currency notes are fed into systems via cameras (e.g., ATMs, vending machines, or mobile apps).
+2. Preprocessing
+- Images are:
+   - Resized to uniform dimensions for standardized processing.
+   - Normalized to enhance brightness and contrast.
+   - Filtered to reduce noise and highlight key patterns.
+3. Feature Extraction
+- Algorithms detect:
+   - Contours, textures, and edges.
+   - Security elements (e.g., holograms, watermarks, UV-sensitive markings).
+4. Classification
+- ML/DL Algorithms:
+   - Classify denominations based on extracted features.
+   - Detect counterfeits by comparing extracted features to genuine banknote datasets.
+5. Output
+- Recognition Results:
+   - Denomination and authenticity are displayed or announced.
+
+link: [https://saiwa.ai/blog/currency-recognition-using-image-processing](https://saiwa.ai/blog/currency-recognition-using-image-processing)
