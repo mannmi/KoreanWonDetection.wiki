@@ -48,7 +48,7 @@ for cluster in clusters:
 
 # Show the plot
 pyplot.show()
-
+```
 
 
 # Birch Clustering
@@ -101,3 +101,4 @@ for cluster in clusters:
 
 # Show the plot
 pyplot.show()
+```
