@@ -58,7 +58,7 @@ Without holding the note up to the light, the hidden face value number can be ob
 - Purpose:
 It enhances security and allows for quick verification of the note's authenticity.
 
-link: [](https://www.komsco.com/guide/sub4.html)
+link: [https://www.komsco.com/guide/sub4.html](https://www.komsco.com/guide/sub4.html)
 
 ## Currency detecton for visually impaired 
 - Run in "check" mode (print formatting issues)
