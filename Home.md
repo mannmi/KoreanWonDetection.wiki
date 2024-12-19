@@ -17,8 +17,8 @@
 - Contributions ("pull requests"):
 
    - [KoreanWonDetection](https://github.com/mannmi/KoreanWonDetection/pulls)
-- [Contribution guide](https://github.com/mannmi/KoreanWonDetection/blob/feat/image_template_matching/Documentation/CONTRIBUTING.md)
+- [Contribution guide](https://github.com/mannmi/KoreanWonDetection/blob/main/docs/CONTRIBUTING.md)
 
-- [Commit Message guideline](https://github.com/mannmi/KoreanWonDetection/blob/feat/image_template_matching/Documentation/COMMIT_MESSAGE.md)
+- [Commit Message guideline](https://github.com/mannmi/KoreanWonDetection/blob/main/docs/COMMIT_MESSAGE.md)
 
-- [Code of Conduct](https://github.com/mannmi/KoreanWonDetection/blob/feat/image_template_matching/Documentation/CODE_OF_CONDUCT.md)
+- [Code of Conduct](https://github.com/mannmi/KoreanWonDetection/blob/main/docs/CODE_OF_CONDUCT.md)
